@@ -1,3 +1,3 @@
 # EECS 448
-     ## Lab 1
-          ### Wiki
+## Lab 1
+### Wiki
